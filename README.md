@@ -1,11 +1,11 @@
-# 🏆 Community Reputation System (D.R.R.)
+#  Community Reputation System (D.R.R.)
 Sistema Descentralizado de Reputación y Recompensas  
 UTN – Facultad Regional Córdoba  
 Grupo: Escudero – Morales – Silvestri  
 
 ---
 
-## 📌 1. Requisitos Previos
+##  1. Requisitos Previos
 
 Antes de ejecutar el proyecto, instalar:
 
@@ -16,7 +16,7 @@ Antes de ejecutar el proyecto, instalar:
 
 ---
 
-## 🦊 2. Configurar MetaMask (PASOS SIMPLES)
+##  2. Configurar MetaMask (PASOS SIMPLES)
 
 1. Instalar la extensión MetaMask desde Chrome Web Store.  
 2. Crear una nueva wallet (seed phrase / contraseña).  
@@ -30,7 +30,7 @@ Antes de ejecutar el proyecto, instalar:
 
 ---
 
-## 👥 3. Cómo cambiar de cuenta (login)
+##  3. Cómo cambiar de cuenta (login)
 
 MetaMask funciona con diferentes cuentas:
 
@@ -47,7 +47,7 @@ Para cambiar de usuario:
 
 ---
 
-## 🛠️ 4. Instalación del Proyecto
+##  4. Instalación del Proyecto
 
 1. Descargar el .rar o clonar el proyecto.
 2. Abrir la carpeta en VS Code.
