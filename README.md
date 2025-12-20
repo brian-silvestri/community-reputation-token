@@ -21,10 +21,10 @@ Antes de ejecutar el proyecto, instalar:
 1. Instalar la extensión MetaMask desde Chrome Web Store.  
 2. Crear una nueva wallet (seed phrase / contraseña).  
 3. Ir a **Configuración → Seguridad y Privacidad** y activar:
-   - ✔ *Mostrar datos hexadecimales*
-   - ✔ *Permitir acceso a sitios locales (file URLs)*  
+   -  *Mostrar datos hexadecimales*
+   -  *Permitir acceso a sitios locales (file URLs)*  
 4. Ir a **Configuración → Avanzado** y activar:
-   - ✔ *Mostrar redes de prueba (Test Networks)*  
+   -  *Mostrar redes de prueba (Test Networks)*  
 5. En la lista de redes elegir o agregar:
    - **Hardhat Localhost 8545**
 
